@@ -1,0 +1,142 @@
+// Bootstrap Navbar Component Styles
+.navbar-wrapper {
+  .component-title {
+    color: #495057;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    padding-left: 0.5rem;
+    border-left: 4px solid #007bff;
+  }
+}
+
+.custom-navbar {
+  background: linear-gradient(135deg, #2c3e50, #34495e) !important;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 0.5rem 1rem;
+
+  .brand-logo {
+    font-weight: 900;
+    font-size: 1.5rem;
+    background: linear-gradient(135deg, #3498db, #e74c3c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-decoration: none;
+
+    &:hover {
+      transform: scale(1.05);
+      transition: transform 0.3s ease;
+    }
+  }
+
+  .navbar-toggler {
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+
+    &:focus {
+      box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.25);
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.95%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+  }
+
+  .nav-link {
+    font-weight: 600;
+    color: #ffffff !important;
+    padding: 0.5rem 1rem !important;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    margin: 0 0.2rem;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-1px);
+    }
+
+    &.active {
+      background: linear-gradient(135deg, #3498db, #2980b9);
+      color: #ffffff !important;
+
+      &:hover {
+        background: linear-gradient(135deg, #2980b9, #21618c);
+      }
+    }
+
+    &.dropdown-toggle {
+      position: relative;
+
+      &::after {
+        border-top-color: #ffffff;
+        transition: transform 0.3s ease;
+      }
+
+      &[aria-expanded="true"]::after {
+        transform: rotate(180deg);
+      }
+    }
+  }
+
+  .welcome-text {
+    color: #ecf0f1 !important;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}
+
+.custom-dropdown {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  padding: 0.5rem 0;
+  background: #ffffff;
+
+  .dropdown-item {
+    padding: 0.7rem 1.5rem;
+    font-weight: 500;
+    color: #495057;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+      color: #007bff;
+      transform: translateX(5px);
+    }
+
+    &.consulting-item {
+      color: #e74c3c;
+      font-weight: 600;
+
+      &:hover {
+        background: linear-gradient(135deg, #e74c3c, #c0392b);
+        color: #ffffff;
+      }
+    }
+  }
+
+  .dropdown-divider {
+    margin: 0.5rem 1rem;
+    border-color: #dee2e6;
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 991.98px) {
+  .custom-navbar {
+    .navbar-nav {
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .welcome-text {
+      margin-top: 1rem;
+      display: inline-block;
+    }
+  }
+}

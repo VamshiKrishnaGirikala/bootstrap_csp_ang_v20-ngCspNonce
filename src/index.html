@@ -5,9 +5,11 @@
   <title>BootstrapCspAngV20</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' dc.services.visualstudio.com cdn.ckeditor.com blob: 'nonce-angular-csp-nonce'; style-src 'self' i.icomoon.io 'nonce-angular-csp-nonce'; object-src 'self' data: *.exostechnology.com ; frame-src maps.googleapis.com data: blob:; connect-src 'self' wss://*.signalr.net *.exostechnology.com *.signalr.net *.b2clogin.com *.microsoftonline.com maps.googleapis.com dc.services.visualstudio.com; img-src 'self' data: maps.gstatic.com *.googleapis.com *.visualstudio.com *.ggpht.com blob:; font-src 'self' i.icomoon.io data: blob:;">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 <body>
-  <app-root></app-root>
+  <app-root ngCspNonce="angular-csp-nonce"></app-root>
 </body>
 </html>

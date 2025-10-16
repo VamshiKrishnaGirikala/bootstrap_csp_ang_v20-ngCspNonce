@@ -1,0 +1,39 @@
+<!-- Bootstrap Navbar Component -->
+<div class="navbar-wrapper mb-4">
+    <h4 class="component-title">Navbar</h4>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark custom-navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand brand-logo" href="#">{{ brandName }}</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item" *ngFor="let item of navItems">
+                        <a class="nav-link" [class.active]="item.active"
+                            [attr.aria-current]="item.active ? 'page' : null" [href]="item.href">{{ item.name }}</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu custom-dropdown">
+                            <li *ngFor="let dropItem of dropdownItems">
+                                <a class="dropdown-item" [href]="dropItem.href">{{ dropItem.name }}</a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item consulting-item" href="#">Consulting</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <span class="navbar-text welcome-text">
+                    Welcome, {{ userName }}!
+                </span>
+            </div>
+        </div>
+    </nav>
+</div>
